@@ -1,0 +1,46 @@
+# PhonePe Pulse – Digital Payment Analytics Dashboard
+
+## Project Overview
+This project analyzes PhonePe digital payment transactions and user data across India using Microsoft Power BI.
+
+The main objective is to explore transaction trends, user activity, and state-wise and district-wise performance through an interactive dashboard.
+
+## Tools Used
+- Microsoft Power BI
+- Power Query
+- DAX
+- CSV Datasets
+
+## Dataset
+The project uses six datasets:
+1. Aggregated Transaction
+2. Aggregated User
+3. Map Transaction
+4. Map User
+5. Top Transaction
+6. Top User
+
+## Data Preparation
+- Removed unnecessary columns.
+- Corrected data types.
+- Standardized state names.
+- Created Year and Quarter fields.
+- Built relationships using dimension tables.
+
+## Dashboard Features
+- Key Performance Indicators (KPIs)
+- Quarterly transaction trends
+- Year-over-Year growth analysis
+- State-wise transaction analysis
+- District-wise transaction analysis
+- India map visualization
+- Interactive filters and slicers
+
+## Project Files
+- `Phone Pe Project-1.pbix` – Power BI project file.
+- `Phone Pe Dashboard.pdf` – Final dashboard.
+
+## Author
+Soham Sakharam Chari
+
+**Project:** PhonePe Pulse – Digital Payment Analytics Dashboard
